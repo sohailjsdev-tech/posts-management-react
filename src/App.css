@@ -1,0 +1,81 @@
+body {
+    background-color: black;
+}
+
+.main-section {
+    padding: 20px;
+}
+
+.section-post {
+    width: 90%;
+}
+
+.ul {
+    display: grid;
+    grid-template-columns: repeat(3, 0.5fr);
+    color: wheat;
+    gap: 3.2rem;
+    list-style: none;
+}
+
+li {
+    width: 300px;
+    background-color: rgb(48, 50, 48);
+    border: 2px solid white;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.btn {
+    background-color: rgb(187, 19, 19);
+    padding-left: 15px;
+    padding-right: 15px;
+    padding-top: 3px;
+    padding-bottom: 3px;
+    border-radius: 2px;
+    font-size: 15px;
+    box-shadow: rgb(167, 54, 73);
+}
+
+.btn:hover {
+    color: white;
+}
+
+.edit {
+    background-color: green;
+    padding-left: 15px;
+    padding-right: 15px;
+    padding-top: 3px;
+    padding-bottom: 3px;
+    margin: 10px;
+    font-size: 15px;
+
+}
+
+.edit:hover {
+    color: white;
+    box-shadow: green;
+}
+
+.section-form {
+    display: flex;
+    gap: 1.2rem;
+    margin-left: 200px;
+    padding: 20px;
+    
+  
+}
+button{
+    background-color: aquamarine;
+    padding-left: 25px;
+    padding-right: 25px;
+    padding-top: 7px;
+    padding-bottom: 5px;
+    font-size: 15px;
+    border-radius: 5px;
+}
+input{
+    padding: 7px;
+    font-size: 18px;
+    background-color: wheat;
+}
